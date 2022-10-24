@@ -28,3 +28,17 @@ Er is een button list en een tickbox list op de NS website, screenreader geeft a
 
 
 <img width="1422" alt="Screenshot 2022-10-24 at 12 41 29" src="https://user-images.githubusercontent.com/94745953/197508386-93d3b5aa-f242-48c9-aa02-c79edabb1905.png">
+
+4. 
+
+5.  
+
+6.  
+
+7. 
+
+8. 
+
+9. 
+
+10. 
