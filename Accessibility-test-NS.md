@@ -13,11 +13,12 @@ score: 85 procent.
 
 ### 1. Pagina heeft een logische tab volgorde?
 
-Pagina heeft een logische tab volgorde ook bij het invullen van input locaties van- en naar-. Met screen reader pagina doorgenomen en getest of de screen reader alle stappen op de pagina doorneemt. 
+De startpagina van NS heeft een logische volgorde, dit heb ik getest met de screenreader. De screenreader neemt alle kopjes door een geeft aan als er een link of een list aanwezig is. Om door een list te gaan krijg je de optie om met control-option-space (MacBook)te gebruiken. 
+
 
 ### 2. Interactieve bedieningselementen zijn gericht op het toetsenbord?
 
-Focus verwijst naar welk element op NS website staat (zoals een veld, selectievakje, knop of link) momenteel ontvangt screen invoer van het toetsenbord. Naast het ontvangen van toetsenbord gebeurtenissen, krijgt het gefocuste element.
+Focus verwijst naar welk element op NS website staat (zoals een veld, selectievakje, knop of link) momenteel ontvangt screen de invoer van het toetsenbord. Naast het ontvangen van toetsenbord gebeurtenissen, krijgt het gefocuste element.
 
 
 
