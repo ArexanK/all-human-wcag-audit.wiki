@@ -47,8 +47,8 @@ Bij gebruik van een input box om in iets in te typen, kan je gebruik maken contr
 
 ## 4. De gebruikersfocus is gericht op nieuwe inhoud die aan de pagina is toegevoegd?
 
-NS geeft via een link een nieuw inhoud aan, dit gebeurt niet met een heading tabindex functie. 
-Maar door op een link te drukken met command+option+tab ga je naar een nieuwe inhoud van de NS pagina. 
+NS geeft via een link een nieuw inhoud met een heading tabindex functie. 
+Door de op de link te drukken met command+option+tab ga je naar een nieuwe inhoud van de NS pagina. 
 screen reader geeft als volgt aan:
 
 
@@ -74,14 +74,19 @@ In de code van NS wordt vooral Aria-label gebruikt en Aria- Controles bij de but
 
 ## 6.  Visuele volgorde op de pagina volgt DOM-volgorde?
 
-Website van NS heeft een DOM volgorde. `<head>` `<body>` `<header>``<main>``<footer>`
-
+Website van NS heeft een DOM volgorde. In de onderstaande afbeelding zie je DOM volgorde 
+ `<head>` `<body>` `<header>``<main>``<footer>`
 
 
 <img width="1319" alt="Screenshot 2022-10-26 at 09 22 50" src="https://user-images.githubusercontent.com/94745953/197961951-0253e3cd-8327-41b3-8571-067e58bef85e.png">
 
 
-7. 
+## 7. De oriëntatiepunten voor HTML5- landmark elementen worden gebruikt om de navigatie te verbeteren?
+
+
+
+
+
 
 8. 
 
