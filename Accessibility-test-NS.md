@@ -83,13 +83,14 @@ Website van NS heeft een DOM volgorde. In de onderstaande afbeelding zie je DOM 
 
 ## 7. De oriëntatiepunten voor HTML5- landmark elementen worden gebruikt om de navigatie te verbeteren?
 
+Homepage van NS maakt gebruik van HTML-5 elementen. 
+
+
+`<head>` `<nav>` `<main>` `<ul>` `<footer>`
+
+<img width="740" alt="Screenshot 2022-10-26 at 11 25 34" src="https://user-images.githubusercontent.com/94745953/197990130-430dc1e8-acf0-4d8b-9738-e834873a47e7.png">
 
 
 
 
 
-8. 
-
-9. 
-
-10. 
