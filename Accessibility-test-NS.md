@@ -48,7 +48,7 @@ Bij gebruik van een input box om in iets in te typen, kan je gebruik maken contr
 ## 4. De gebruikersfocus is gericht op nieuwe inhoud die aan de pagina is toegevoegd?
 
 NS geeft via een link een nieuw inhoud aan, dit gebeurt niet met een heading tabindex functie. 
-door op een link te drukken met comman+option+tab ga je naar een nieuwe inhoud van de NS pagina. 
+Maar door op een link te drukken met command+option+tab ga je naar een nieuwe inhoud van de NS pagina. 
 screen reader geeft als volgt aan:
 
 
@@ -58,17 +58,28 @@ screen reader geeft als volgt aan:
 <img width="1304" alt="Screenshot 2022-10-25 at 13 12 02" src="https://user-images.githubusercontent.com/94745953/197758761-12a65d04-37ac-41e4-816d-d37ef2ae9403.png">
 
 
-
-
-
-oplossing:
+### Oplossing:
 Als de focus van een gebruiker op nieuwe inhoud op een pagina wilt beheren, zoek je een goede heading in de nieuw geladen inhoud en richt daarop. De eenvoudigste manier om dit voor elkaar te krijgen, is door de heading een tabindex van -1 te geven (voorbeeld `<h2 tabindex="-1"> insert text</h2>`) en de methode focus() aan te roepen in <script>.
 
 
 
-5.  
+## 5.  Aangepast besturingselement hebben Aria-rollen?
 
-6.  
+In de code van NS wordt vooral Aria-label gebruikt en Aria- Controles bij de buttons. 
+
+`<div class="usabilla_live_button_container" id="usabilla_live_button_container_573631356" role="button" tabindex="0" aria-label="Usabilla Feedback Button"> `
+
+<img width="995" alt="Screenshot 2022-10-25 at 12 32 33" src="https://user-images.githubusercontent.com/94745953/197958945-e4facb67-27e3-498e-a2b6-25e7a48a31c4.png">
+
+
+## 6.  Visuele volgorde op de pagina volgt DOM-volgorde?
+
+Website van NS heeft een DOM volgorde. `<head>` `<body>` `<header>``<main>``<footer>`
+
+
+
+<img width="1319" alt="Screenshot 2022-10-26 at 09 22 50" src="https://user-images.githubusercontent.com/94745953/197961951-0253e3cd-8327-41b3-8571-067e58bef85e.png">
+
 
 7. 
 
