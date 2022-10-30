@@ -75,7 +75,10 @@ In de code van NS wordt vooral Aria-label gebruikt en Aria- Controles bij de but
 ## 6.  Visuele volgorde op de pagina volgt DOM-volgorde?
 
 Website van NS heeft een DOM volgorde. In de onderstaande afbeelding zie je DOM volgorde 
- `<head>` `<body>` `<header>``<main>``<footer>`
+ `<nav>` `<main>` `<ul>` `<footer>`
+
+
+
 
 
 <img width="1319" alt="Screenshot 2022-10-26 at 09 22 50" src="https://user-images.githubusercontent.com/94745953/197961951-0253e3cd-8327-41b3-8571-067e58bef85e.png">
@@ -85,8 +88,7 @@ Website van NS heeft een DOM volgorde. In de onderstaande afbeelding zie je DOM 
 
 Homepage van NS maakt gebruik van HTML-5 elementen. 
 
-
-`<head>` `<nav>` `<main>` `<ul>` `<footer>`
+ `<head>` `<body>` `<header>` `<main>` `<footer>` 
 
 <img width="740" alt="Screenshot 2022-10-26 at 11 25 34" src="https://user-images.githubusercontent.com/94745953/197990130-430dc1e8-acf0-4d8b-9738-e834873a47e7.png">
 
